@@ -16,6 +16,7 @@
 ## 📑 Table of Contents
 
 - [🧭 Overview](#overview)
+- [🏆 Leaderboard](#leaderboard)
 - [📦 Data](#data)
 - [🗂️ Repository Structure](#repository-structure)
 - [⚙️ Installation](#installation)
@@ -59,6 +60,457 @@ tasks. Across 20 evaluated image editing methods, agentic methods deliver
 conspicuous gains on reasoning-intensive cases while modest gains on
 execution-hard ones, and AIE-Router shows strong editing capability with
 better efficiency.
+
+<a id="leaderboard"></a>
+
+## 🏆 Leaderboard
+
+<div style="overflow-x: auto;">
+
+<table align="center">
+  <thead>
+    <tr>
+      <th rowspan="2" align="center">Rank</th>
+      <th rowspan="2" align="left">Method</th>
+      <th colspan="2" align="center">Overall</th>
+      <th colspan="2" align="center">Both-Easy</th>
+      <th colspan="2" align="center">Reason-Hard</th>
+      <th colspan="2" align="center">Exec-Hard</th>
+      <th colspan="2" align="center">Both-Hard</th>
+    </tr>
+    <tr>
+      <th align="right">SR</th>
+      <th align="right">CP</th>
+      <th align="right">SR</th>
+      <th align="right">CP</th>
+      <th align="right">SR</th>
+      <th align="right">CP</th>
+      <th align="right">SR</th>
+      <th align="right">CP</th>
+      <th align="right">SR</th>
+      <th align="right">CP</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">🥇</td>
+      <td align="left">GPT2.5‑AIE‑Router</td>
+      <td align="right"><b>83.9</b></td>
+      <td align="right">0.652</td>
+      <td align="right"><b>89.8</b></td>
+      <td align="right">0.617</td>
+      <td align="right">82.3</td>
+      <td align="right">0.669</td>
+      <td align="right"><b>84.5</b></td>
+      <td align="right">0.662</td>
+      <td align="right"><b>76.5</b></td>
+      <td align="right">0.670</td>
+    </tr>
+    <tr>
+      <td align="center">🥈</td>
+      <td align="left">NB2‑AIE‑Router</td>
+      <td align="right">79.3</td>
+      <td align="right">0.677</td>
+      <td align="right">89.5</td>
+      <td align="right">0.649</td>
+      <td align="right">76.5</td>
+      <td align="right">0.713</td>
+      <td align="right">77.3</td>
+      <td align="right">0.679</td>
+      <td align="right">69.9</td>
+      <td align="right">0.669</td>
+    </tr>
+    <tr>
+      <td align="center">🥉</td>
+      <td align="left">Nano Banana 3</td>
+      <td align="right">77.9</td>
+      <td align="right"><b>0.768</b></td>
+      <td align="right">86.8</td>
+      <td align="right"><b>0.784</b></td>
+      <td align="right"><b>82.8</b></td>
+      <td align="right">0.786</td>
+      <td align="right">77.5</td>
+      <td align="right">0.743</td>
+      <td align="right">59.0</td>
+      <td align="right"><b>0.754</b></td>
+    </tr>
+    <tr>
+      <td align="center">4</td>
+      <td align="left">GPT‑Image‑2.5</td>
+      <td align="right">77.9</td>
+      <td align="right">0.628</td>
+      <td align="right">89.3</td>
+      <td align="right">0.602</td>
+      <td align="right">74.1</td>
+      <td align="right">0.644</td>
+      <td align="right">78.1</td>
+      <td align="right">0.632</td>
+      <td align="right">65.5</td>
+      <td align="right">0.641</td>
+    </tr>
+    <tr>
+      <td align="center">5</td>
+      <td align="left">GPT‑Image‑2</td>
+      <td align="right">77.1</td>
+      <td align="right">0.633</td>
+      <td align="right">89.4</td>
+      <td align="right">0.618</td>
+      <td align="right">75.3</td>
+      <td align="right">0.648</td>
+      <td align="right">77.4</td>
+      <td align="right">0.639</td>
+      <td align="right">60.3</td>
+      <td align="right">0.630</td>
+    </tr>
+    <tr>
+      <td align="center">6</td>
+      <td align="left">Nano Banana 2.1</td>
+      <td align="right">74.3</td>
+      <td align="right">0.647</td>
+      <td align="right">82.0</td>
+      <td align="right">0.652</td>
+      <td align="right">78.2</td>
+      <td align="right">0.677</td>
+      <td align="right">68.0</td>
+      <td align="right">0.636</td>
+      <td align="right">65.8</td>
+      <td align="right">0.615</td>
+    </tr>
+    <tr>
+      <td align="center">7</td>
+      <td align="left">GPT‑Image‑1.5</td>
+      <td align="right">73.7</td>
+      <td align="right">0.590</td>
+      <td align="right">85.3</td>
+      <td align="right">0.541</td>
+      <td align="right">72.9</td>
+      <td align="right">0.606</td>
+      <td align="right">71.9</td>
+      <td align="right">0.604</td>
+      <td align="right">59.5</td>
+      <td align="right">0.628</td>
+    </tr>
+    <tr>
+      <td align="center">8</td>
+      <td align="left">Nano Banana 2</td>
+      <td align="right">72.7</td>
+      <td align="right">0.664</td>
+      <td align="right">86.3</td>
+      <td align="right">0.644</td>
+      <td align="right">70.0</td>
+      <td align="right">0.673</td>
+      <td align="right">72.4</td>
+      <td align="right">0.671</td>
+      <td align="right">56.1</td>
+      <td align="right">0.672</td>
+    </tr>
+    <tr>
+      <td align="center">9</td>
+      <td align="left">Nano Banana Pro</td>
+      <td align="right">71.6</td>
+      <td align="right">0.669</td>
+      <td align="right">83.6</td>
+      <td align="right">0.636</td>
+      <td align="right">70.0</td>
+      <td align="right">0.693</td>
+      <td align="right">71.7</td>
+      <td align="right">0.687</td>
+      <td align="right">55.6</td>
+      <td align="right">0.665</td>
+    </tr>
+    <tr>
+      <td align="center">10</td>
+      <td align="left">JoyAI‑AIE‑Router</td>
+      <td align="right">64.5</td>
+      <td align="right">0.658</td>
+      <td align="right">79.5</td>
+      <td align="right">0.621</td>
+      <td align="right">61.1</td>
+      <td align="right">0.694</td>
+      <td align="right">60.0</td>
+      <td align="right">0.659</td>
+      <td align="right">52.1</td>
+      <td align="right">0.666</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+<details>
+<summary>Show the remaining 17 methods (ranks 11–27)</summary>
+
+<div style="overflow-x: auto;">
+
+<table align="center">
+  <thead>
+    <tr>
+      <th rowspan="2" align="center">Rank</th>
+      <th rowspan="2" align="left">Method</th>
+      <th colspan="2" align="center">Overall</th>
+      <th colspan="2" align="center">Both-Easy</th>
+      <th colspan="2" align="center">Reason-Hard</th>
+      <th colspan="2" align="center">Exec-Hard</th>
+      <th colspan="2" align="center">Both-Hard</th>
+    </tr>
+    <tr>
+      <th align="right">SR</th>
+      <th align="right">CP</th>
+      <th align="right">SR</th>
+      <th align="right">CP</th>
+      <th align="right">SR</th>
+      <th align="right">CP</th>
+      <th align="right">SR</th>
+      <th align="right">CP</th>
+      <th align="right">SR</th>
+      <th align="right">CP</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">11</td>
+      <td align="left">FireRed‑AIE‑Router</td>
+      <td align="right">64.4</td>
+      <td align="right">0.751</td>
+      <td align="right">78.9</td>
+      <td align="right">0.719</td>
+      <td align="right">63.6</td>
+      <td align="right"><b>0.813</b></td>
+      <td align="right">60.4</td>
+      <td align="right"><b>0.766</b></td>
+      <td align="right">48.5</td>
+      <td align="right">0.704</td>
+    </tr>
+    <tr>
+      <td align="center">12</td>
+      <td align="left">Nano Banana</td>
+      <td align="right">62.3</td>
+      <td align="right">0.647</td>
+      <td align="right">76.2</td>
+      <td align="right">0.591</td>
+      <td align="right">58.4</td>
+      <td align="right">0.679</td>
+      <td align="right">59.4</td>
+      <td align="right">0.657</td>
+      <td align="right">50.1</td>
+      <td align="right">0.678</td>
+    </tr>
+    <tr>
+      <td align="center">13</td>
+      <td align="left">JoyAI‑Image‑Edit</td>
+      <td align="right">60.4</td>
+      <td align="right">0.650</td>
+      <td align="right">77.4</td>
+      <td align="right">0.616</td>
+      <td align="right">55.3</td>
+      <td align="right">0.687</td>
+      <td align="right">57.1</td>
+      <td align="right">0.657</td>
+      <td align="right">45.2</td>
+      <td align="right">0.645</td>
+    </tr>
+    <tr>
+      <td align="center">14</td>
+      <td align="left">FireRed‑Image‑Edit‑1.1</td>
+      <td align="right">60.3</td>
+      <td align="right">0.709</td>
+      <td align="right">79.0</td>
+      <td align="right">0.706</td>
+      <td align="right">60.0</td>
+      <td align="right">0.766</td>
+      <td align="right">58.0</td>
+      <td align="right">0.731</td>
+      <td align="right">35.7</td>
+      <td align="right">0.613</td>
+    </tr>
+    <tr>
+      <td align="center">15</td>
+      <td align="left">FLUX.2 [klein] 9B</td>
+      <td align="right">58.9</td>
+      <td align="right">0.748</td>
+      <td align="right">79.3</td>
+      <td align="right">0.740</td>
+      <td align="right">55.3</td>
+      <td align="right">0.791</td>
+      <td align="right">49.4</td>
+      <td align="right">0.749</td>
+      <td align="right">44.7</td>
+      <td align="right">0.707</td>
+    </tr>
+    <tr>
+      <td align="center">16</td>
+      <td align="left">FLUX.2 [dev]</td>
+      <td align="right">55.4</td>
+      <td align="right">0.698</td>
+      <td align="right">72.7</td>
+      <td align="right">0.729</td>
+      <td align="right">51.7</td>
+      <td align="right">0.765</td>
+      <td align="right">51.4</td>
+      <td align="right">0.657</td>
+      <td align="right">38.9</td>
+      <td align="right">0.619</td>
+    </tr>
+    <tr>
+      <td align="center">17</td>
+      <td align="left">LongCat‑Image‑Edit</td>
+      <td align="right">54.5</td>
+      <td align="right">0.612</td>
+      <td align="right">72.7</td>
+      <td align="right">0.589</td>
+      <td align="right">54.3</td>
+      <td align="right">0.666</td>
+      <td align="right">51.3</td>
+      <td align="right">0.594</td>
+      <td align="right">31.6</td>
+      <td align="right">0.601</td>
+    </tr>
+    <tr>
+      <td align="center">18</td>
+      <td align="left">FLUX.2 [klein] 4B</td>
+      <td align="right">52.6</td>
+      <td align="right">0.747</td>
+      <td align="right">73.6</td>
+      <td align="right">0.730</td>
+      <td align="right">46.2</td>
+      <td align="right">0.780</td>
+      <td align="right">43.4</td>
+      <td align="right">0.765</td>
+      <td align="right">40.6</td>
+      <td align="right">0.711</td>
+    </tr>
+    <tr>
+      <td align="center">19</td>
+      <td align="left">EditThinker‑AIE‑Router</td>
+      <td align="right">48.8</td>
+      <td align="right">0.663</td>
+      <td align="right">72.6</td>
+      <td align="right">0.611</td>
+      <td align="right">49.1</td>
+      <td align="right">0.716</td>
+      <td align="right">31.9</td>
+      <td align="right">0.693</td>
+      <td align="right">33.6</td>
+      <td align="right">0.636</td>
+    </tr>
+    <tr>
+      <td align="center">20</td>
+      <td align="left">EditThinker</td>
+      <td align="right">46.9</td>
+      <td align="right">0.653</td>
+      <td align="right">71.9</td>
+      <td align="right">0.602</td>
+      <td align="right">46.6</td>
+      <td align="right">0.701</td>
+      <td align="right">29.3</td>
+      <td align="right">0.671</td>
+      <td align="right">31.8</td>
+      <td align="right">0.649</td>
+    </tr>
+    <tr>
+      <td align="center">21</td>
+      <td align="left">Qwen‑Image‑Edit‑2511</td>
+      <td align="right">43.3</td>
+      <td align="right">0.665</td>
+      <td align="right">69.5</td>
+      <td align="right">0.612</td>
+      <td align="right">40.7</td>
+      <td align="right">0.709</td>
+      <td align="right">25.8</td>
+      <td align="right">0.692</td>
+      <td align="right">29.2</td>
+      <td align="right">0.656</td>
+    </tr>
+    <tr>
+      <td align="center">22</td>
+      <td align="left">Step1X‑Edit‑v1.2</td>
+      <td align="right">41.4</td>
+      <td align="right">0.667</td>
+      <td align="right">70.3</td>
+      <td align="right">0.645</td>
+      <td align="right">36.0</td>
+      <td align="right">0.727</td>
+      <td align="right">31.3</td>
+      <td align="right">0.651</td>
+      <td align="right">17.2</td>
+      <td align="right">0.647</td>
+    </tr>
+    <tr>
+      <td align="center">23</td>
+      <td align="left">IntentEdit‑AIE‑Router</td>
+      <td align="right">38.1</td>
+      <td align="right">0.694</td>
+      <td align="right">66.2</td>
+      <td align="right">0.690</td>
+      <td align="right">34.3</td>
+      <td align="right">0.759</td>
+      <td align="right">28.9</td>
+      <td align="right">0.664</td>
+      <td align="right">12.4</td>
+      <td align="right">0.654</td>
+    </tr>
+    <tr>
+      <td align="center">24</td>
+      <td align="left">FLUX.1 Kontext [dev]</td>
+      <td align="right">36.7</td>
+      <td align="right">0.696</td>
+      <td align="right">65.5</td>
+      <td align="right">0.696</td>
+      <td align="right">29.6</td>
+      <td align="right">0.755</td>
+      <td align="right">28.3</td>
+      <td align="right">0.673</td>
+      <td align="right">13.1</td>
+      <td align="right">0.650</td>
+    </tr>
+    <tr>
+      <td align="center">25</td>
+      <td align="left">IntentEdit</td>
+      <td align="right">36.1</td>
+      <td align="right">0.656</td>
+      <td align="right">65.3</td>
+      <td align="right">0.654</td>
+      <td align="right">32.2</td>
+      <td align="right">0.728</td>
+      <td align="right">25.3</td>
+      <td align="right">0.658</td>
+      <td align="right">10.7</td>
+      <td align="right">0.566</td>
+    </tr>
+    <tr>
+      <td align="center">26</td>
+      <td align="left">OmniGen2</td>
+      <td align="right">30.6</td>
+      <td align="right">0.676</td>
+      <td align="right">57.2</td>
+      <td align="right">0.676</td>
+      <td align="right">27.2</td>
+      <td align="right">0.711</td>
+      <td align="right">22.0</td>
+      <td align="right">0.716</td>
+      <td align="right">5.5</td>
+      <td align="right">0.581</td>
+    </tr>
+    <tr>
+      <td align="center">27</td>
+      <td align="left">BAGEL</td>
+      <td align="right">30.2</td>
+      <td align="right">0.716</td>
+      <td align="right">56.3</td>
+      <td align="right">0.752</td>
+      <td align="right">24.3</td>
+      <td align="right">0.759</td>
+      <td align="right">19.9</td>
+      <td align="right">0.749</td>
+      <td align="right">11.1</td>
+      <td align="right">0.568</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+</details>
 
 <a id="data"></a>
 
@@ -578,12 +1030,6 @@ These read the `eval_report.json` files under `--base` and write
   [SAM 2](https://github.com/facebookresearch/sam2).
 - Source benchmarks: ImgEdit, GEdit-Bench, REDEdit-Bench, UniREditBench,
   KRIS-Bench, RISEBench.
-
-<a id="license"></a>
-
-## 📄 License
-
-<!-- TODO: choose a license -->
 
 <a id="citation"></a>
 
