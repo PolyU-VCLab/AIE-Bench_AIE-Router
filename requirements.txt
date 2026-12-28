@@ -1,0 +1,31 @@
+# ---- core: evaluation / router / data construction ----
+openai>=1.90
+pillow
+requests
+numpy
+tqdm
+pycocotools
+scikit-image
+matplotlib
+serpapi              # Google image search in the router (reference retrieval)
+
+# ---- tool server: controller + Grounded-SAM worker ----
+torch
+torchvision
+transformers         # BERT text encoder for GroundingDINO
+fastapi
+uvicorn
+pydantic
+supervision
+pyyaml
+addict
+yapf
+opencv-python
+timm
+# SAM 2 must be installed from source:
+#   pip install git+https://github.com/facebookresearch/sam2.git
+
+# ---- baseline inference (inference_scripts/infer_*.py, open-weight models) ----
+accelerate
+diffusers
+sentencepiece
