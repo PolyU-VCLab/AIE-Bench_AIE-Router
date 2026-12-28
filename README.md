@@ -29,7 +29,6 @@
 - [📊 4. Evaluation](#evaluation)
   - [📈 Metrics](#metrics)
 - [🙏 Acknowledgements](#acknowledgements)
-- [📄 License](#license)
 - [✍️ Citation](#citation)
 
 <a id="overview"></a>
